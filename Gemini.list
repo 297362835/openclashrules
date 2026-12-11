@@ -31,6 +31,11 @@ DOMAIN,notebooklm.google.com
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN,notebooklm-pa.googleapis.com
 
+# 6. NotebookLM
+DOMAIN,notebook.google.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN,notebook-pa.googleapis.com
+
 # ==========================================
 # Google AI 美国分流规则结束
 # ==========================================
