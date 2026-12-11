@@ -31,7 +31,7 @@ DOMAIN,notebooklm.google.com
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN,notebooklm-pa.googleapis.com
 
-# 6. NotebookLM
+# 6. Notebook
 DOMAIN,notebook.google.com
 DOMAIN-SUFFIX,notebook.google
 DOMAIN,notebook-pa.googleapis.com
