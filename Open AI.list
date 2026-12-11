@@ -1,0 +1,41 @@
+
+# ==========================================
+# ChatGPT / OpenAI 美国节点分流
+# OpenClash / Clash Premium
+# ==========================================
+
+# 1. ChatGPT 网页版及 WebSocket
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN,chat.openai.com
+
+# 2. OpenAI 官方网站及 API
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,auth.openai.com
+
+# 3. ChatGPT 静态资源及文件服务
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,cdn.platform.openai.com
+
+# 4. 登录及身份验证
+DOMAIN,auth0.openai.com
+DOMAIN,setup.auth.openai.com
+DOMAIN,setup.workos.com
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+
+# 5. ChatGPT 客户端
+DOMAIN,android.chat.openai.com
+DOMAIN,ios.chat.openai.com
+DOMAIN,desktop.chat.openai.com
+DOMAIN,tcr9i.chat.openai.com
+
+# 6. ChatGPT 图片及资源
+DOMAIN,images.workoscdn.com
+DOMAIN,workos.imgix.net
+
+# ==========================================
+# ChatGPT 美国分流规则结束
+# ==========================================
