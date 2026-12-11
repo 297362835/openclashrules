@@ -1,7 +1,36 @@
-# Gemini 规则
+# ==========================================
+# Google AI 全家桶 - 美国节点分流
+# OpenClash / Clash Premium
+# ==========================================
+
+# 1. Gemini 网页版
 DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN,bard.google.com
+
+# 2. Google AI Studio
+DOMAIN,aistudio.google.com
 DOMAIN-SUFFIX,ai.google.dev
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,makersuite.google.com
+
+# 3. Gemini API
+DOMAIN,generativelanguage.googleapis.com
+
+# 4. Gemini 后台服务
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
+
+# 5. Google AI 其他服务
 DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,notebooklm.google.com
-DOMAIN-SUFFIX,notebook.google
+DOMAIN,alkalicore-pa.clients6.google.com
+
+# 6. NotebookLM
+DOMAIN,notebooklm.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN,notebooklm-pa.googleapis.com
+
+# ==========================================
+# Google AI 美国分流规则结束
+# ==========================================
